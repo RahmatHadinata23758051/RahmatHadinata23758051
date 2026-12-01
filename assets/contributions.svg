@@ -12,7 +12,7 @@
 <line x1="30" x2="1038" y1="53" y2="53" stroke="#2a333d"/>
 <rect class="day" x="63" y="78" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:0.180s"><title>2025-12-01: level 0</title></rect>
 <rect class="day" x="63" y="96" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:0.215s"><title>2025-12-02: level 0</title></rect>
-<rect class="day" x="63" y="114" width="12" height="12" rx="3" fill="#325247" style="animation-delay:0.250s"><title>2025-12-03: level 1</title></rect>
+<rect class="day" x="63" y="114" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:0.250s"><title>2025-12-03: level 0</title></rect>
 <rect class="day" x="63" y="132" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:0.285s"><title>2025-12-04: level 0</title></rect>
 <rect class="day" x="63" y="150" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:0.320s"><title>2025-12-05: level 0</title></rect>
 <rect class="day" x="63" y="168" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:0.355s"><title>2025-12-06: level 0</title></rect>
@@ -158,7 +158,7 @@
 <rect class="day" x="423" y="168" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.015s"><title>2026-04-25: level 1</title></rect>
 <rect class="day" x="423" y="186" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.050s"><title>2026-04-26: level 1</title></rect>
 <rect class="day" x="441" y="78" width="12" height="12" rx="3" fill="#325247" style="animation-delay:0.873s"><title>2026-04-27: level 1</title></rect>
-<rect class="day" x="441" y="96" width="12" height="12" rx="3" fill="#407762" style="animation-delay:0.908s"><title>2026-04-28: level 2</title></rect>
+<rect class="day" x="441" y="96" width="12" height="12" rx="3" fill="#325247" style="animation-delay:0.908s"><title>2026-04-28: level 1</title></rect>
 <rect class="day" x="441" y="114" width="12" height="12" rx="3" fill="#325247" style="animation-delay:0.943s"><title>2026-04-29: level 1</title></rect>
 <rect class="day" x="441" y="132" width="12" height="12" rx="3" fill="#325247" style="animation-delay:0.978s"><title>2026-04-30: level 1</title></rect>
 <rect class="day" x="441" y="150" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.013s"><title>2026-05-01: level 1</title></rect>
@@ -186,7 +186,7 @@
 <rect class="day" x="495" y="168" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.147s"><title>2026-05-23: level 0</title></rect>
 <rect class="day" x="495" y="186" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.182s"><title>2026-05-24: level 0</title></rect>
 <rect class="day" x="513" y="78" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.005s"><title>2026-05-25: level 1</title></rect>
-<rect class="day" x="513" y="96" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.040s"><title>2026-05-26: level 1</title></rect>
+<rect class="day" x="513" y="96" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.040s"><title>2026-05-26: level 0</title></rect>
 <rect class="day" x="513" y="114" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.075s"><title>2026-05-27: level 0</title></rect>
 <rect class="day" x="513" y="132" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.110s"><title>2026-05-28: level 1</title></rect>
 <rect class="day" x="513" y="150" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.145s"><title>2026-05-29: level 1</title></rect>
@@ -226,7 +226,7 @@
 <rect class="day" x="603" y="132" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.275s"><title>2026-07-02: level 0</title></rect>
 <rect class="day" x="603" y="150" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.310s"><title>2026-07-03: level 1</title></rect>
 <rect class="day" x="603" y="168" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.345s"><title>2026-07-04: level 0</title></rect>
-<rect class="day" x="603" y="186" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.380s"><title>2026-07-05: level 1</title></rect>
+<rect class="day" x="603" y="186" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.380s"><title>2026-07-05: level 0</title></rect>
 <rect class="day" x="621" y="78" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.203s"><title>2026-07-06: level 1</title></rect>
 <rect class="day" x="621" y="96" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.238s"><title>2026-07-07: level 0</title></rect>
 <rect class="day" x="621" y="114" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.273s"><title>2026-07-08: level 1</title></rect>
@@ -270,9 +270,9 @@
 <rect class="day" x="711" y="168" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.543s"><title>2026-08-15: level 0</title></rect>
 <rect class="day" x="711" y="186" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.578s"><title>2026-08-16: level 1</title></rect>
 <rect class="day" x="729" y="78" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.401s"><title>2026-08-17: level 0</title></rect>
-<rect class="day" x="729" y="96" width="12" height="12" rx="3" fill="#407762" style="animation-delay:1.436s"><title>2026-08-18: level 2</title></rect>
-<rect class="day" x="729" y="114" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.471s"><title>2026-08-19: level 1</title></rect>
-<rect class="day" x="729" y="132" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.506s"><title>2026-08-20: level 1</title></rect>
+<rect class="day" x="729" y="96" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.436s"><title>2026-08-18: level 0</title></rect>
+<rect class="day" x="729" y="114" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.471s"><title>2026-08-19: level 0</title></rect>
+<rect class="day" x="729" y="132" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.506s"><title>2026-08-20: level 0</title></rect>
 <rect class="day" x="729" y="150" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.541s"><title>2026-08-21: level 0</title></rect>
 <rect class="day" x="729" y="168" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.576s"><title>2026-08-22: level 0</title></rect>
 <rect class="day" x="729" y="186" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.611s"><title>2026-08-23: level 0</title></rect>
@@ -375,6 +375,7 @@
 <rect class="day" x="981" y="168" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:2.038s"><title>2026-11-28: level 0</title></rect>
 <rect class="day" x="981" y="186" width="12" height="12" rx="3" fill="#325247" style="animation-delay:2.073s"><title>2026-11-29: level 1</title></rect>
 <rect class="day" x="999" y="78" width="12" height="12" rx="3" fill="#26323c" style="animation-delay:1.896s"><title>2026-11-30: level 0</title></rect>
+<rect class="day" x="999" y="96" width="12" height="12" rx="3" fill="#325247" style="animation-delay:1.931s"><title>2026-12-01: level 1</title></rect>
 <line x1="30" y1="223" x2="1038" y2="223" stroke="#2a333d"/>
-<text x="30" y="244" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#8192a4">PUBLIC GITHUB DATA / UPDATED 2026-11-30</text>
+<text x="30" y="244" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#8192a4">PUBLIC GITHUB DATA / UPDATED 2026-12-01</text>
 <text x="1038" y="244" text-anchor="end" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="10" fill="#9caebe">LESS / MORE</text></svg>
